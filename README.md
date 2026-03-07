@@ -8,7 +8,8 @@
 
 * 🎓 BSIT Student
 * ☕ Java Enthusiast
-* 📱 Android Developer
+
+*Currently studying 📱 Android Developing
 
 ---
 
