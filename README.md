@@ -10,17 +10,18 @@
 * ☕ Java Enthusiast
 
 *Currently studying 📱 Android Developing
-
 ---
 
 ## 📁 Featured Projects
 
-### ☕ [Project Name Here]
-> *A brief, italicized tagline describing the project purpose.*
+### 🎮 [KDA Frag Bet](https://github.com/lamarskiiiii/fantasy-draft-esports-)
+> *A high-logic Java application for esports drafting, server-based simulations, and virtual betting.*
 
-A more detailed paragraph explaining the application. Describe how it streamlines a process or solves a specific problem.
+A comprehensive desktop application built to simulate the competitive environment of Valorant and CS:GO leagues. It features a complex backend designed to handle user authentication, positional drafting, and a simulated game engine.
 
-* **Tech Stack:** Java, Android Studio, XML, SQLite.
+* **Tech Stack:** Java, OOP, Concurrent Collections.
 * **Key Features:**
-    * 🚀 Feature 1: Description of a major functional component.
-    * 🛠️ Feature 2: Description of another key technical highlight.
+    * 🚀 **Drafting Engine:** Implements round-based logic with strict positional limits for team balance.
+    * 🎲 **Game Simulation:** Calculates winners based on real-world player stats (KDA/ACS) and randomized variance.
+    * 💰 **Virtual Economy:** Secure deposit/withdrawal simulations and admin-moderated betting pools.
+
