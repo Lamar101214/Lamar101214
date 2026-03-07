@@ -1,9 +1,25 @@
-# ABOUT-ME
+# Hi there! 👋
 
-☕ Laurenz Marion Talabucon | Java Developer
+# I'm Laurenz Marion Talabucon.
 
-IT Student specializing in Java and high-performance application logic. From building robust desktop systems in C# to crafting mobile experiences in Android Studio.
+---
 
-Main Stack: Java (Core & Android)
-Secondary: C#, SQL, XML
-Current Focus: Optimizing Java-based Android apps and architectural patterns.
+## 💻 About Me
+
+* 🎓 BSIT Student
+* ☕ Java Enthusiast
+* 📱 Android Developer
+
+---
+
+## 📁 Featured Projects
+
+### ☕ [Project Name Here]
+> *A brief, italicized tagline describing the project purpose.*
+
+A more detailed paragraph explaining the application. Describe how it streamlines a process or solves a specific problem.
+
+* **Tech Stack:** Java, Android Studio, XML, SQLite.
+* **Key Features:**
+    * 🚀 Feature 1: Description of a major functional component.
+    * 🛠️ Feature 2: Description of another key technical highlight.
