@@ -9,7 +9,7 @@
 * 🎓 BSIT Student
 * ☕ Java Enthusiast
 
-*Currently studying 📱 Android Developing
+*Currently studying Android Developing and C#
 ---
 
 ## 📁 Featured Projects
