@@ -25,7 +25,7 @@ A comprehensive desktop application built to simulate the competitive environmen
     * 🎲 **Game Simulation:** Calculates winners based on real-world player stats (KDA/ACS) and randomized variance.
     * 💰 **Virtual Economy:** Secure deposit/withdrawal simulations and admin-moderated betting pools.
 
-### [Study Aura] https://github.com/Lamar101214/HackathonEducAI/tree/main)
+### [Study Aura] (https://github.com/Lamar101214/HackathonEducAI/tree/main)
 
 Meet our automated modular study workplace 🧠.
 
