@@ -25,3 +25,14 @@ A comprehensive desktop application built to simulate the competitive environmen
     * 🎲 **Game Simulation:** Calculates winners based on real-world player stats (KDA/ACS) and randomized variance.
     * 💰 **Virtual Economy:** Secure deposit/withdrawal simulations and admin-moderated betting pools.
 
+### [Study Aura] https://github.com/Lamar101214/HackathonEducAI/tree/main)
+
+Meet our automated modular study workplace 🧠.
+
+* **Tech Stack:** VS Code, n8n.
+
+* **Key Features:**
+   *  ** Modular system that allows user to study with AI without constant delays.
+   *  ** Different types of study types for users to enhance their knowledge.
+   *  ** An AI chat model that can be received questions and provide answers real time.
+
