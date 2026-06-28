@@ -26,6 +26,7 @@ A comprehensive desktop application built to simulate the competitive environmen
     * 💰 **Virtual Economy:** Secure deposit/withdrawal simulations and admin-moderated betting pools.
 
 ### [Study Aura](https://github.com/Lamar101214/HackathonEducAI)
+> *An automated modular study workspace.*
 
 Meet our automated modular study workplace 🧠.
 
