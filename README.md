@@ -57,4 +57,16 @@ A unified school and family web portal developed for Casa De Soleil Child Develo
   - **Role-Based Access Control:** Dedicated dashboards and strict server-side data isolation across Admin, Teacher, Student, and Parent roles.
   - **Section-Scoped Releases & Snapshots:** Versioned curriculum masters with immutable JSON rubric snapshots and customizable availability windows.
   - **Automated Assessments & Tracking:** Server-scored timed quizzes, file submissions, period/daily attendance logs, and CSV/JSON backup exports.
+ 
+### [SimplusClinic](https://github.com/Lamar101214/SimplusClinic)
+
+> A desktop clinic management system with layered architecture and role-based workflows.
+
+Built with C# (.NET Windows Forms) and SQL Server, SimplusClinic streamlines patient records, doctor directories, medical histories, and live appointment monitoring across a clean multi-tier architecture (`Domain`, `Application`, `Infrastructure`, and `WinForms`).
+
+- **Tech Stack:** C#, .NET Windows Forms, Microsoft SQL Server, PowerShell, Python.
+- **Key Features:**
+  - **Layered Clean Architecture:** Separates domain rules (`AppointmentRules`, `EntityValidator`), repository data access, and desktop UI components for maintainability.
+  - **Live Appointment Monitoring & Records:** Tracks patient consultations, medical histories, doctor specializations, and standardized Philippine Standard Geographic Code (PSGC) location lookups.
+  - **Role-Based Authentication & Testing:** Includes hashed credential authentication, SQL stored procedures/permissions, and an automated integration/unit test suite (`SimplusClinic.Tests`).
 
