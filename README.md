@@ -33,8 +33,8 @@ A comprehensive desktop application built to simulate the competitive environmen
     * **Drafting Engine:** Implements round-based logic with strict positional limits for team balance.
     * **Game Simulation:** Calculates winners based on real-world player stats (KDA/ACS) and randomized variance.
     * **Virtual Economy:** Secure deposit/withdrawal simulations and admin-moderated betting pools.
-      
- <img width="714" height="403" alt="image" src="https://github.com/user-attachments/assets/139ac45d-09eb-48ab-a94a-40d7557ab39b" />
+
+<img width="714" height="403" alt="image" src="https://github.com/user-attachments/assets/139ac45d-09eb-48ab-a94a-40d7557ab39b" />
 
 
 ### [Study Aura](https://github.com/Lamar101214/HackathonEducAI)
@@ -48,6 +48,9 @@ Built with React, TypeScript, Vite, Supabase, and n8n, Study Aura transforms upl
   - **AI Studio Pipelines:** Automated n8n workflows that generate flashcards, mind maps, quizzes, presentation slides, structured tables, and audio overviews from user sources.
   - **Source-Grounded AI Chat & Web Search:** Context-aware study assistant powered by dedicated Source Reader and Web Search AI agent pipelines.
   - **Gamified Aura Progression:** XP tracking, tool proficiency metrics, and activity logs to encourage consistent study habits.
+  - 
+<img width="785" height="383" alt="image" src="https://github.com/user-attachments/assets/8b3933d1-7593-4422-a6d1-5f9a0b210e4b" />
+
 
 ### [Casa De Soleil eLMS](https://github.com/Lamar101214/Casa-de-soleil-elms)
 
@@ -60,7 +63,9 @@ A unified school and family web portal developed for Casa De Soleil Child Develo
   - **Role-Based Access Control:** Dedicated dashboards and strict server-side data isolation across Admin, Teacher, Student, and Parent roles.
   - **Section-Scoped Releases & Snapshots:** Versioned curriculum masters with immutable JSON rubric snapshots and customizable availability windows.
   - **Automated Assessments & Tracking:** Server-scored timed quizzes, file submissions, period/daily attendance logs, and CSV/JSON backup exports.
- 
+
+ <img width="1920" height="931" alt="image" src="https://github.com/user-attachments/assets/59d2f97b-3f09-406d-8597-a2e222c6a2da" />
+
 ### [SimplusClinic](https://github.com/Lamar101214/SimplusClinic)
 
 > A desktop clinic management system with layered architecture and role-based workflows.
@@ -96,5 +101,8 @@ Built with C# (.NET Windows Forms) and Microsoft SQL Server, this system central
   - **Point-of-Sale (POS) & Order Processing:** Handles cashier order entry, item customization, and automated receipt/transaction logging.
   - **Recipe-Linked Inventory & Waste Logs:** Deducts raw ingredients automatically per sale based on product recipes and tracks spoilage or operational waste.
   - **Role-Based Access Control (RBAC):** Separates permissions across Cashiers, Baristas/Staff, and Administrators for secure inventory and sales reporting.
+
+  <img width="874" height="553" alt="image" src="https://github.com/user-attachments/assets/02875400-64fa-497d-99c1-82a789663b70" />
+
     
 
