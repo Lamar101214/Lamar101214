@@ -33,6 +33,9 @@ A comprehensive desktop application built to simulate the competitive environmen
     * **Drafting Engine:** Implements round-based logic with strict positional limits for team balance.
     * **Game Simulation:** Calculates winners based on real-world player stats (KDA/ACS) and randomized variance.
     * **Virtual Economy:** Secure deposit/withdrawal simulations and admin-moderated betting pools.
+      
+ <img width="714" height="403" alt="image" src="https://github.com/user-attachments/assets/139ac45d-09eb-48ab-a94a-40d7557ab39b" />
+
 
 ### [Study Aura](https://github.com/Lamar101214/HackathonEducAI)
 
