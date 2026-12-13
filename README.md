@@ -78,6 +78,9 @@ Built with C# (.NET Windows Forms) and SQL Server, SimplusClinic streamlines pat
   - **Live Appointment Monitoring & Records:** Tracks patient consultations, medical histories, doctor specializations, and standardized Philippine Standard Geographic Code (PSGC) location lookups.
   - **Role-Based Authentication & Testing:** Includes hashed credential authentication, SQL stored procedures/permissions, and an automated integration/unit test suite (`SimplusClinic.Tests`).
  
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4f5ddded-b978-4187-8216-45a3a1ac3024" />
+
+ 
 ### [eBilihan](https://github.com/Lamar101214/eBilihan)
 
 > An intelligent point-of-sale and digital ledger for Philippine sari-sari stores *(Top 30 Finalist — eGovPH Hackathon 2026)*.
