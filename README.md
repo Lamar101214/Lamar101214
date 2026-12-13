@@ -35,7 +35,16 @@ A comprehensive desktop application built to simulate the competitive environmen
     * **Virtual Economy:** Secure deposit/withdrawal simulations and admin-moderated betting pools.
 
 ### [Study Aura](https://github.com/Lamar101214/HackathonEducAI)
-> *An automated modular study workspace.*
+
+> An AI-powered modular study workspace and gamified learning platform.
+
+Built with React, TypeScript, Vite, Supabase, and n8n, Study Aura transforms uploaded course sources and live web searches into interactive study materials through nine dedicated AI agent pipelines.
+
+- **Tech Stack:** React, TypeScript, Vite, Supabase, n8n, Docker.
+- **Key Features:**
+  - **AI Studio Pipelines:** Automated n8n workflows that generate flashcards, mind maps, quizzes, presentation slides, structured tables, and audio overviews from user sources.
+  - **Source-Grounded AI Chat & Web Search:** Context-aware study assistant powered by dedicated Source Reader and Web Search AI agent pipelines.
+  - **Gamified Aura Progression:** XP tracking, tool proficiency metrics, and activity logs to encourage consistent study habits.
 
 
 ### [Casa De Soleil eLMS](https://github.com/Lamar101214/Casa-de-soleil-elms)
