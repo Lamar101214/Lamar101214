@@ -37,6 +37,18 @@ A comprehensive desktop application built to simulate the competitive environmen
 ### [Study Aura](https://github.com/Lamar101214/HackathonEducAI)
 > *An automated modular study workspace.*
 
+
+### [Casa De Soleil eLMS](https://github.com/Lamar101214/Casa-de-soleil-elms)
+
+> A Web-Based Electronic Learning Management System with Role-Based Access Control ([Live Demo](https://casa-de-soleil-elms.onrender.com/)).
+
+A unified school and family web portal developed for Casa De Soleil Child Development Center, replacing fragmented paper logs and spreadsheets with a role-based platform for Administrators, Teachers, Students, and Parents.
+
+- **Tech Stack:** HTML5, Tailwind CSS, Vanilla JavaScript, Node.js, PostgreSQL (Supabase).
+- **Key Features:**
+  - **Role-Based Access Control:** Dedicated dashboards and strict server-side data isolation across Admin, Teacher, Student, and Parent roles.
+  - **Section-Scoped Releases & Snapshots:** Versioned curriculum masters with immutable JSON rubric snapshots and customizable availability windows.
+  - **Automated Assessments & Tracking:** Server-scored timed quizzes, file submissions, period/daily attendance logs, and CSV/JSON backup exports.
 Meet our automated modular study workplace .
 
 * **Tech Stack:** VS Code, n8n.
