@@ -90,6 +90,9 @@ Built with React, TypeScript, Vite, Capacitor, and an Express backend, eBilihan 
   - **DICT eGovPH API Integration:** Connects to six government APIs—including eVerify, Face Liveness, eGovChain, eMessage, and eReport—for verified merchant onboarding and civic reporting.
   - **Identity-Gated Micro-Lending & Ledger:** Enables verified store owners to access micro-loans with automated PDF loan agreements and real-time wallet tracking.
  
+<img width="846" height="253" alt="image" src="https://github.com/user-attachments/assets/f45671c8-b2b5-4b64-b0f7-0652c9e79292" />
+
+ 
 ### [Brewha's and Sandwitches Cafe](https://github.com/Lamar101214/BrewhasCafe)
 
 > A desktop point-of-sale (POS), recipe costing, and inventory management system for cafe operations.
