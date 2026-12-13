@@ -69,4 +69,17 @@ Built with C# (.NET Windows Forms) and SQL Server, SimplusClinic streamlines pat
   - **Layered Clean Architecture:** Separates domain rules (`AppointmentRules`, `EntityValidator`), repository data access, and desktop UI components for maintainability.
   - **Live Appointment Monitoring & Records:** Tracks patient consultations, medical histories, doctor specializations, and standardized Philippine Standard Geographic Code (PSGC) location lookups.
   - **Role-Based Authentication & Testing:** Includes hashed credential authentication, SQL stored procedures/permissions, and an automated integration/unit test suite (`SimplusClinic.Tests`).
+ 
+### [eBilihan](https://github.com/Lamar101214/eBilihan)
+
+> An intelligent point-of-sale and digital ledger for Philippine sari-sari stores *(Top 30 Finalist — eGovPH Hackathon 2026)*.
+
+Built with React, TypeScript, Vite, Capacitor, and an Express backend, eBilihan equips micro-enterprises with mobile barcode checkout, inventory tracking, digital wallets, and identity-gated micro-lending powered by DICT eGov APIs.
+
+- **Tech Stack:** React, TypeScript, Vite, Capacitor, Node.js, Express, Render, Vercel.
+- **Key Features:**
+  - **Mobile POS & Barcode Checkout:** Streamlines daily storefront sales, product catalog management, digital receipt generation, and multi-channel e-wallet payments (eGov Pay, GCash, GoTyme, MariBank).
+  - **DICT eGovPH API Integration:** Connects to six government APIs—including eVerify, Face Liveness, eGovChain, eMessage, and eReport—for verified merchant onboarding and civic reporting.
+  - **Identity-Gated Micro-Lending & Ledger:** Enables verified store owners to access micro-loans with automated PDF loan agreements and real-time wallet tracking.
+    
 
