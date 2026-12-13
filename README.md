@@ -81,5 +81,17 @@ Built with React, TypeScript, Vite, Capacitor, and an Express backend, eBilihan 
   - **Mobile POS & Barcode Checkout:** Streamlines daily storefront sales, product catalog management, digital receipt generation, and multi-channel e-wallet payments (eGov Pay, GCash, GoTyme, MariBank).
   - **DICT eGovPH API Integration:** Connects to six government APIs—including eVerify, Face Liveness, eGovChain, eMessage, and eReport—for verified merchant onboarding and civic reporting.
   - **Identity-Gated Micro-Lending & Ledger:** Enables verified store owners to access micro-loans with automated PDF loan agreements and real-time wallet tracking.
+ 
+### [Brewha's and Sandwitches Cafe](https://github.com/Lamar101214/BrewhasCafe)
+
+> A desktop point-of-sale (POS), recipe costing, and inventory management system for cafe operations.
+
+Built with C# (.NET Windows Forms) and Microsoft SQL Server, this system centralizes storefront order checkout, ingredient-level recipe tracking, waste logging, and role-based administrative oversight.
+
+- **Tech Stack:** C#, .NET Windows Forms, Microsoft SQL Server.
+- **Key Features:**
+  - **Point-of-Sale (POS) & Order Processing:** Handles cashier order entry, item customization, and automated receipt/transaction logging.
+  - **Recipe-Linked Inventory & Waste Logs:** Deducts raw ingredients automatically per sale based on product recipes and tracks spoilage or operational waste.
+  - **Role-Based Access Control (RBAC):** Separates permissions across Cashiers, Baristas/Staff, and Administrators for secure inventory and sales reporting.
     
 
