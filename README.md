@@ -46,7 +46,6 @@ Built with React, TypeScript, Vite, Supabase, and n8n, Study Aura transforms upl
   - **Source-Grounded AI Chat & Web Search:** Context-aware study assistant powered by dedicated Source Reader and Web Search AI agent pipelines.
   - **Gamified Aura Progression:** XP tracking, tool proficiency metrics, and activity logs to encourage consistent study habits.
 
-
 ### [Casa De Soleil eLMS](https://github.com/Lamar101214/Casa-de-soleil-elms)
 
 > A Web-Based Electronic Learning Management System with Role-Based Access Control ([Live Demo](https://casa-de-soleil-elms.onrender.com/)).
@@ -58,12 +57,4 @@ A unified school and family web portal developed for Casa De Soleil Child Develo
   - **Role-Based Access Control:** Dedicated dashboards and strict server-side data isolation across Admin, Teacher, Student, and Parent roles.
   - **Section-Scoped Releases & Snapshots:** Versioned curriculum masters with immutable JSON rubric snapshots and customizable availability windows.
   - **Automated Assessments & Tracking:** Server-scored timed quizzes, file submissions, period/daily attendance logs, and CSV/JSON backup exports.
-Meet our automated modular study workplace .
-
-* **Tech Stack:** VS Code, n8n.
-
-* **Key Features:**
-   *  ** Modular system that allows user to study with AI without constant delays.
-   *  ** Different types of study types for users to enhance their knowledge.
-   *  ** An AI chat model that can be received questions and provide answers real time.
 
