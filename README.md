@@ -110,5 +110,23 @@ Built with C# (.NET Windows Forms) and Microsoft SQL Server, this system central
 
   <img width="874" height="553" alt="image" src="https://github.com/user-attachments/assets/02875400-64fa-497d-99c1-82a789663b70" />
 
+  ### [Yggdrasil Veterinary Clinic](https://yggdrasil-vet-clinic.vercel.app)
+
+> *A modern, responsive web application for companion and exotic veterinary care with online appointment booking and a protected staff portal.*
+
+A full-stack clinic showcase and booking platform built for Yggdrasil Veterinary Clinic. Visitors can explore veterinary services for dogs, cats, and exotic pets, watch clinic reels, and request pay-at-clinic appointments online while staff manage bookings behind an authenticated admin route.
+
+- **Tech Stack:** React, Vite, TypeScript, Tailwind CSS, Supabase, Vercel.
+- **Key Features:**
+  - **Responsive Service Showcase:** Mobile-friendly landing page highlighting companion and exotic pet care services, species guides, and clinic highlights.
+  - **Appointment Booking Modal:** Captures owner details, mobile number, pet species, requested service, preferred date, and optional notes with Supabase persistence.
+  - **Protected Admin Portal (`/admin`):** Secured with Supabase Auth and Row Level Security (RLS) so clients can submit bookings while only authenticated staff can view and manage appointments.
+  - **SEO & Deployment:** Configured with `vercel.json` SPA rewrites, auto-deployed via Vercel, and verified/indexed in Google Search Console.
+
+[![Yggdrasil Veterinary Clinic](YOUR_SCREENSHOT_URL_HERE)](https://yggdrasil-vet-clinic.vercel.app)
+
+<img width="1916" height="926" alt="image" src="https://github.com/user-attachments/assets/919e61b8-2f65-4942-ad86-c25d74d8f29b" />
+
+
     
 
