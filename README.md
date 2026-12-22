@@ -123,7 +123,7 @@ A full-stack clinic showcase and booking platform built for Yggdrasil Veterinary
   - **Protected Admin Portal (`/admin`):** Secured with Supabase Auth and Row Level Security (RLS) so clients can submit bookings while only authenticated staff can view and manage appointments.
   - **SEO & Deployment:** Configured with `vercel.json` SPA rewrites, auto-deployed via Vercel, and verified/indexed in Google Search Console.
 
-[![Yggdrasil Veterinary Clinic](YOUR_SCREENSHOT_URL_HERE)](https://yggdrasil-vet-clinic.vercel.app)
+(https://yggdrasil-vet-clinic.vercel.app)
 
 <img width="1916" height="926" alt="image" src="https://github.com/user-attachments/assets/919e61b8-2f65-4942-ad86-c25d74d8f29b" />
 
